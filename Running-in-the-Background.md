@@ -20,4 +20,4 @@ Option 3: Disregarding all output from the MITM
 * Returns a number which is the Process ID (PID)
 
 ## Kill the MITM in the background
-* Run "kill <PID>" where PID is the number returned upon executing the nohup command
+* Run `kill <PID>` where PID is the number returned upon executing the nohup command
