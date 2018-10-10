@@ -5,7 +5,7 @@
 * MITM
 
 ## Options
-Option 1: This is the minimal configuration to run the MITM in the background.
+Option 1: This is the minimal configuration to run the MITM in the background.  
 nohup node /root/MITM/mitm/index.js HACS20X_Test 10000 172.20.0.2 101 &  
 * Returns a number which is the Process ID (PID)
 * It will place a file called nohup.out in the current working directory where any output from the MITM will be stored.
