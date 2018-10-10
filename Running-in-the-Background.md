@@ -1,7 +1,7 @@
 # Running the MITM in the background
 
 ## What you need
-* nohup <- this is the command
+* nohup <- this is a command
 * MITM
 
 ## Options
