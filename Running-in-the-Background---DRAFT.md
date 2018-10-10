@@ -10,7 +10,7 @@ nohup node /root/MITM/mitm/index.js HACS20X_Test 10000 172.20.0.2 101 &
 * Returns a number which is the Process ID (PID)
 * It will place a file called nohup.out in the current working directory where any output from the MITM will be stored.
 
-Option 2:  
+Option 2: Redirecting standard out and standard err to a file
 nohup node /root/MITM/mitm/index.js HACS20X_Test 10000 172.20.0.2 101 > &
 * Returns a number which is the Process ID (PID)
 * It will place a file called nohup.out in the current working directory where any output from the MITM will be stored.
