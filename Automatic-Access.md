@@ -6,7 +6,8 @@
 ## What does it do?
 * MITM compromises a honeypot by placing the credentials (username and password) used by the attacker's login attempt onto the container.
 * **Important Note:** The container makes the ultimate decision. The container's /etc/ssh/sshd_config file has the ability to deny login credentials even though they may be valid (i.e. _DenyUsers root_)
-* Compromise of the honeypot will only occur once per instance of the MITM.
+* ## _**Compromise of the honeypot will only occur once per instance of the MITM.**_
+  * Instance is defined as each executable run
 
 ## What are the options?
 Normal Distribution  
