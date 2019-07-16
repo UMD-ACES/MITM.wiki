@@ -1,7 +1,7 @@
 # MITM Installation
 
 ## Script
-install.sh in the root directory
+[install.sh](https://github.com/UMD-ACES/MITM/blob/master/install.sh) in the root directory
 
 ## Details
 * Installation of necessary tools
