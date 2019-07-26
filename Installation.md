@@ -3,7 +3,7 @@
 ## Script
 [install.sh](https://github.com/UMD-ACES/MITM/blob/master/install.sh) in the root directory
 
-## Details
+## Script Details
 * Installation of necessary tools
   * `apt-get install -y sudo build-essential curl php-cli gcc g++ make`
 * Installation of node.js and npm
