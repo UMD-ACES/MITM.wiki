@@ -1,3 +1,3 @@
 Welcome to the MITM wiki!
 
-Please see the nav bar for more info.
+* [Installation](https://github.com/UMD-ACES/MITM/wiki/Installation)
