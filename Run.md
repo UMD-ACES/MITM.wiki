@@ -22,13 +22,12 @@ With MITM:
 `node /root/MITM/mitm/index.js class_groupID port container_ip container_id [autoAccessEnable] [config_file]`
 
 Example A:
+`node /root/MITM/mitm/index.js HACS200_1A 10000 172.20.0.2 101`
 
-node /root/MITM/mitm/index.js HACS200_1A 10000 172.20.0.2 101
 Example B:
+`node /root/MITM/mitm/index.js HACS200_1A 10000 172.20.0.2 101 true`
 
-node /root/MITM/mitm/index.js HACS200_1A 10000 172.20.0.2 101 true
 Example C (view setting up multiple config files here):
-
-node /root/MITM/mitm/index.js HACS200_1A 10000 172.20.0.2 101 true mitm_101.js
+`node /root/MITM/mitm/index.js HACS200_1A 10000 172.20.0.2 101 true mitm_101.js`
 
 *See this [page](https://github.com/UMD-ACES/MITM/wiki/Running-in-the-Background) to start a MITM SSH Server instance in the background*
