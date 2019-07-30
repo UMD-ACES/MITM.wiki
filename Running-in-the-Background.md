@@ -1,6 +1,6 @@
 # Running the MITM in the background
 
-## What you need
+## Prerequisites
 * nohup <- this is a command
 * MITM
 
