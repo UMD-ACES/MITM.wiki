@@ -17,4 +17,8 @@ Original SSH Connection:
 With MITM:  
 <img width="612" alt="Screen Shot 2019-07-29 at 9 51 50 PM" src="https://user-images.githubusercontent.com/17655081/62094430-1c623400-b24b-11e9-8d72-7fdaffed7e19.png">
 
+## Start a MITM SSH Server instance (foreground)
 
+node /root/MITM/mitm/index.js class_groupID port container_ip container_id [autoAccessEnable] [config_file]
+
+See this [page](https://github.com/UMD-ACES/MITM/wiki/Running-in-the-Background) to start a MITM SSH Server instance in the background
