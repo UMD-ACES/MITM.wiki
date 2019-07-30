@@ -1,7 +1,7 @@
 Welcome to the MITM wiki!
 
 * [Installation](https://github.com/UMD-ACES/MITM/wiki/Installation)
-* [Spawn an instance](https://github.com/UMD-ACES/MITM/wiki/Run)
+* [Spawn an instance](https://github.com/UMD-ACES/MITM/wiki/Spawn-a-MITM-SSH-Server-instance)
 * [Data Collection](https://github.com/UMD-ACES/MITM/wiki/Data-Collection)
 
 Features:
