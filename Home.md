@@ -5,7 +5,7 @@ Welcome to the MITM wiki!
 * Data Collection
 
 Features:
-* Multiple config files
+* [Multiple config files](https://github.com/UMD-ACES/MITM/wiki/Multiple-config-files)
 * Automatic Access
 
 Miscellaneous:
