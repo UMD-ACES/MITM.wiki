@@ -15,5 +15,6 @@ Original SSH Connection:
 <img width="619" alt="Screen Shot 2019-07-29 at 9 46 48 PM" src="https://user-images.githubusercontent.com/17655081/62094237-672f7c00-b24a-11e9-8b82-d4f2e17a5cda.png">
 
 With MITM:  
-<img width="616" alt="Screen Shot 2019-07-29 at 9 45 28 PM" src="https://user-images.githubusercontent.com/17655081/62094188-38190a80-b24a-11e9-8a71-eab350709515.png">
+<img width="612" alt="Screen Shot 2019-07-29 at 9 51 50 PM" src="https://user-images.githubusercontent.com/17655081/62094430-1c623400-b24b-11e9-8d72-7fdaffed7e19.png">
+
 
