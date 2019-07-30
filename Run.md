@@ -1,10 +1,11 @@
-# Launch MITM SSH server
+# Launch a MITM SSH server
 
 ## Requisites
 
-* The MITM SSH Server software will be running on the host OS.
-  * This indicates that the MITM processes will show up in the Proxmox Host's processes list but it will not show inside the container's processes list. The container will thus not have access to the MITM SSH server processes.
 * Each MITM SSH Server instance is associated with a container/honeypot (specified with the command line arguments).
+* The MITM SSH Server software will be running on the host OS instead of the guest OS.
+  * This indicates that the MITM processes will show up in the Proxmox Host's processes list but it will not show inside the container's processes list. The container will thus not have access to the MITM SSH server processes.
+
 
 ## Networking
 
