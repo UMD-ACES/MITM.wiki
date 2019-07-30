@@ -17,8 +17,8 @@ Original SSH Connection:
 With MITM:  
 <img width="612" alt="Screen Shot 2019-07-29 at 9 51 50 PM" src="https://user-images.githubusercontent.com/17655081/62094430-1c623400-b24b-11e9-8d72-7fdaffed7e19.png">
 
-You must then use a firewall rule to redirect the incoming SSH traffic from the Internet to its respective MITM SSH server process running on the Proxmox Host.
-* Each MITM SSH Server must then use a different port.
+You must then use a firewall rule to redirect the incoming SSH traffic from the Internet to its respective MITM SSH server instance running on the Proxmox Host.
+* Each MITM SSH Server instance must then use a different port.
 
 ## Start a MITM SSH Server instance (foreground)
 
