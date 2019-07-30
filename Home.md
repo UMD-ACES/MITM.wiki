@@ -6,7 +6,7 @@ Welcome to the MITM wiki!
 
 Features:
 * [Multiple config files](https://github.com/UMD-ACES/MITM/wiki/Multiple-config-files)
-* Automatic Access
+* [Automatic Access](https://github.com/UMD-ACES/MITM/wiki/Automatic-Access)
 
 Miscellaneous:
-* Run MITM in the background
+* [Run MITM in the background](https://github.com/UMD-ACES/MITM/wiki/Running-in-the-Background)
