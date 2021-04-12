@@ -15,8 +15,9 @@ cd ./MITM
 (requires root user permissions)
 
 ## Script Details
+(You don't need to run this if you are using the install script, this is an explanation of the script)
 * Installation of necessary tools
-  * `apt-get install -y sudo build-essential curl php-cli gcc g++ make`
+  * `sudo apt-get install -y sudo build-essential curl php-cli gcc g++ make`
 * Installation of node.js and npm
   * `curl -sL https://deb.nodesource.com/setup_10.x | sudo -E bash -`
   * `sudo apt-get install -y nodejs`
