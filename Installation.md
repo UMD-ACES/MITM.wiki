@@ -1,7 +1,18 @@
 # MITM Installation
 
-## Script
-[install.sh](https://github.com/UMD-ACES/MITM/blob/master/install.sh) in the root directory
+## Install Process
+
+```
+git clone https://github.com/UMD-ACES/MITM
+```
+
+Installation script is provided in [install.sh](https://github.com/UMD-ACES/MITM/blob/master/install.sh) in the repo root directory. To run it:
+
+```
+cd ./MITM
+./install.sh
+```
+(requires root user permissions)
 
 ## Script Details
 * Installation of necessary tools
