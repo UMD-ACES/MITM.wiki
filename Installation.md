@@ -10,7 +10,7 @@ Installation script is provided in [install.sh](https://github.com/UMD-ACES/MITM
 
 ```
 cd ./MITM
-./install.sh
+sudo ./install.sh
 ```
 (requires root user permissions)
 
