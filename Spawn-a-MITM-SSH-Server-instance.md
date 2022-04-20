@@ -26,15 +26,11 @@ Copy the MITM example config file inside the config folder (`mitm_example.js`) a
 
 ## Start a MITM SSH Server instance (foreground)
 
-`node [full path to ./mitm/index.js] class_groupID port container_ip container_id [autoAccessEnable] [config_file]`
+```
+node [full path to ./mitm.js] [options]
+```
 
-Example A:
-`node [full path to ./mitm/index.js] HACS200_1A 10000 172.20.0.2 101`
+You can always use the `--help` option to see a full list of configuration options.
 
-Example B:
-`node [full path to ./mitm/index.js] HACS200_1A 10000 172.20.0.2 101 true`
-
-Example C (view setting up multiple config files here):
-`node [full path to ./mitm/index.js] HACS200_1A 10000 172.20.0.2 101 true mitm_101.js`
 
 *See this [page](https://github.com/UMD-ACES/MITM/wiki/Running-in-the-Background) to start a MITM SSH Server instance in the background*
