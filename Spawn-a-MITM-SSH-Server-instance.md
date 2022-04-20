@@ -20,10 +20,6 @@ With MITM:
 A firewall rule is then required to redirect the incoming SSH traffic from the Internet to its respective MITM SSH server instance running on the Proxmox Host.
 * Each MITM SSH Server instance must use a different port between 1024 and 65535.
 
-## Configuration
-
-Copy the MITM example config file inside the config folder (`mitm_example.js`) and name it `mitm.js`. See the README in the project repository to understand all of the possible options that the config file offers.
-
 ## Start a MITM SSH Server instance (foreground)
 
 ```
